@@ -62,7 +62,7 @@ Scratch-resistant labels are useful across several industries:
 
 A label is often one of the first things a customer notices on a packaged product. Peeling edges, scratched printing, and faded information can make even a well-packaged item look less professional.
 
-With **wholesale Scratch Resistant labels**[https://www.bluerosepackaging.com/location/city-of-commerce/buy-wholesale-scratch-resistant-labels-near-me-in-city-of-commerce/], you can explore labeling options suited to regular handling, product identification, and packaging requirements. BlueRose Packaging can help you discuss material choices, label dimensions, and printing requirements for your application.
+With [**wholesale Scratch Resistant labels**][https://www.bluerosepackaging.com/location/city-of-commerce/buy-wholesale-scratch-resistant-labels-near-me-in-city-of-commerce/], you can explore labeling options suited to regular handling, product identification, and packaging requirements. BlueRose Packaging can help you discuss material choices, label dimensions, and printing requirements for your application.
 
 Whether your labels are applied to plastic containers, metal components, cartons, or finished products, selecting the right combination of material, adhesive, and protective finish is important.
 
